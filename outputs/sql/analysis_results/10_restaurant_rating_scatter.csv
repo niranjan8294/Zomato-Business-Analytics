@@ -1,0 +1,201 @@
+﻿restaurant_id,restaurant_name,city,cuisine,rating,total_orders,delivered_orders,recognized_revenue,average_order_value,cancellation_rate_pct
+R0111,Biryani By Kilo,Chennai,Cafe,3.5,282,173,143258.9,828.09,21.63
+R0184,KFC,Gurugram,Pizza,3.5,254,160,137312.42,858.2,17.72
+R0089,Starbucks,Noida,Healthy,3.5,271,162,135162.1,834.33,18.45
+R0047,Starbucks,Pune,Cafe,3.5,228,143,131333.84,918.42,21.49
+R0065,Burger King,Gurugram,Cafe,3.5,248,141,123671.92,877.11,20.16
+R0026,Haldiram's,Delhi,Biryani,3.5,251,141,122832.42,871.15,20.32
+R0182,Chaayos,Hyderabad,North Indian,3.5,234,139,116328.44,836.9,20.09
+R0062,Subway,Chennai,Pizza,3.6,286,173,148661.47,859.31,20.98
+R0101,Chaayos,Mumbai,Biryani,3.6,272,156,140781.31,902.44,24.26
+R0144,Behrouz Biryani,Gurugram,Pizza,3.6,253,152,139343.66,916.73,17.39
+R0050,Subway,Mumbai,Cafe,3.6,269,151,136665.3,905.07,21.19
+R0128,KFC,Hyderabad,Fast Food,3.6,274,155,129194.11,833.51,21.17
+R0039,Starbucks,Mumbai,North Indian,3.6,253,146,123659.49,846.98,22.13
+R0073,McDonald's,Bengaluru,North Indian,3.6,241,143,117677.6,822.92,22.82
+R0190,Biryani By Kilo,Noida,Healthy,3.6,241,135,113866.86,843.46,22.82
+R0044,Starbucks,Delhi,Pizza,3.6,235,133,110931.92,834.07,24.26
+R0058,KFC,Hyderabad,Cafe,3.7,269,174,151266.51,869.35,16.73
+R0008,Chaayos,Delhi,Pizza,3.7,274,165,144835.89,877.79,18.25
+R0196,Burger King,Pune,Healthy,3.7,273,156,141354.78,906.12,20.88
+R0063,Burger King,Pune,North Indian,3.7,250,165,138898.54,841.81,18.4
+R0198,McDonald's,Bengaluru,Healthy,3.7,281,160,136512.48,853.2,23.84
+R0142,Chaayos,Chennai,Biryani,3.7,241,151,131055.05,867.91,19.92
+R0130,Behrouz Biryani,Mumbai,Pizza,3.7,249,152,128951.25,848.36,21.69
+R0156,Burger King,Pune,North Indian,3.7,254,153,128260.24,838.3,16.54
+R0085,Domino's Pizza,Delhi,Fast Food,3.7,229,144,127306.87,884.08,22.27
+R0081,Starbucks,Noida,Pizza,3.7,249,142,126616.68,891.67,18.88
+R0015,McDonald's,Pune,Healthy,3.7,240,143,126353.69,883.59,20.0
+R0180,KFC,Hyderabad,North Indian,3.7,248,140,120746.37,862.47,22.18
+R0092,Biryani By Kilo,Gurugram,Fast Food,3.7,238,132,116199.8,880.3,19.33
+R0158,Haldiram's,Noida,Cafe,3.8,277,169,146108.03,864.54,18.41
+R0124,Barbeque Nation,Gurugram,Pizza,3.8,266,153,143892.36,940.47,20.68
+R0167,Starbucks,Delhi,Healthy,3.8,266,157,142266.62,906.16,20.68
+R0175,Barbeque Nation,Delhi,Pizza,3.8,272,158,138970.48,879.56,19.49
+R0160,Starbucks,Gurugram,Healthy,3.8,249,151,132791.8,879.42,21.69
+R0098,Behrouz Biryani,Gurugram,North Indian,3.8,251,151,131017.54,867.67,20.32
+R0100,Burger King,Chennai,Fast Food,3.8,270,152,130410.32,857.96,23.7
+R0097,Haldiram's,Delhi,Fast Food,3.8,243,144,127372.07,884.53,18.52
+R0024,Biryani By Kilo,Noida,Pizza,3.8,240,150,126384.45,842.56,20.0
+R0200,Pizza Hut,Mumbai,Fast Food,3.8,238,147,123648.89,841.15,18.91
+R0163,Burger King,Bengaluru,Healthy,3.8,251,147,123444.63,839.76,20.32
+R0110,Domino's Pizza,Chennai,North Indian,3.8,228,143,119253.47,833.94,19.3
+R0131,KFC,Delhi,Fast Food,3.8,242,135,114215.51,846.04,22.73
+R0079,Haldiram's,Bengaluru,North Indian,3.8,259,135,113696.29,842.19,23.17
+R0174,Barbeque Nation,Noida,Biryani,3.8,220,116,106225.8,915.74,22.27
+R0052,Behrouz Biryani,Pune,Pizza,3.9,239,153,143039.88,934.9,18.83
+R0088,Barbeque Nation,Chennai,North Indian,3.9,253,161,133927.79,831.85,15.42
+R0121,Burger King,Bengaluru,Cafe,3.9,259,157,131194.52,835.63,18.53
+R0109,Pizza Hut,Chennai,Healthy,3.9,269,142,124338.98,875.63,21.56
+R0161,Pizza Hut,Chennai,Healthy,3.9,228,141,122592.29,869.45,21.93
+R0134,Behrouz Biryani,Delhi,Healthy,3.9,258,140,118240.17,844.57,22.09
+R0022,Behrouz Biryani,Chennai,North Indian,3.9,245,138,116624.14,845.1,24.9
+R0199,Burger King,Mumbai,Biryani,4.0,268,171,151168.97,884.03,19.78
+R0137,Pizza Hut,Chennai,Biryani,4.0,274,168,145928.09,868.62,20.8
+R0009,Biryani By Kilo,Pune,Healthy,4.0,272,154,143106.46,929.26,19.12
+R0013,Biryani By Kilo,Gurugram,Fast Food,4.0,277,165,142268.41,862.23,19.86
+R0183,KFC,Chennai,Biryani,4.0,244,158,139932.44,885.65,15.57
+R0090,Starbucks,Hyderabad,Cafe,4.0,254,151,135502.0,897.36,20.08
+R0077,Biryani By Kilo,Hyderabad,Pizza,4.0,255,152,134133.76,882.46,20.39
+R0162,Domino's Pizza,Pune,Biryani,4.0,248,152,129613.19,852.72,18.95
+R0119,Starbucks,Pune,Biryani,4.0,233,159,129475.4,814.31,12.88
+R0045,Biryani By Kilo,Mumbai,Cafe,4.0,257,149,129294.51,867.75,19.84
+R0152,Haldiram's,Delhi,Cafe,4.0,243,144,129261.71,897.65,18.52
+R0029,Biryani By Kilo,Pune,Fast Food,4.0,237,149,129092.22,866.39,15.61
+R0056,KFC,Bengaluru,North Indian,4.0,237,153,125760.11,821.96,18.57
+R0105,McDonald's,Mumbai,Healthy,4.0,248,146,123909.07,848.69,20.16
+R0177,Domino's Pizza,Chennai,North Indian,4.0,236,139,122714.03,882.83,22.03
+R0048,Chaayos,Pune,Biryani,4.0,251,144,118650.92,823.96,19.52
+R0032,Barbeque Nation,Gurugram,Cafe,4.0,242,136,112496.23,827.18,22.73
+R0133,Burger King,Pune,Cafe,4.1,279,175,143603.23,820.59,17.2
+R0003,Barbeque Nation,Chennai,Pizza,4.1,251,160,140428.16,877.68,17.13
+R0095,McDonald's,Mumbai,Pizza,4.1,267,163,137629.11,844.35,18.35
+R0125,Biryani By Kilo,Noida,Cafe,4.1,259,148,129147.21,872.62,23.94
+R0143,Domino's Pizza,Pune,North Indian,4.1,253,150,128302.79,855.35,19.76
+R0054,Domino's Pizza,Hyderabad,Pizza,4.1,230,140,127368.54,909.78,21.74
+R0012,McDonald's,Bengaluru,North Indian,4.1,236,150,127143.94,847.63,19.92
+R0157,Biryani By Kilo,Pune,Fast Food,4.1,249,142,119917.62,844.49,17.67
+R0049,Barbeque Nation,Bengaluru,Fast Food,4.1,240,137,115735.83,844.79,25.0
+R0150,Biryani By Kilo,Mumbai,Biryani,4.1,245,137,113492.4,828.41,23.67
+R0120,Biryani By Kilo,Hyderabad,North Indian,4.1,222,126,112650.94,894.06,26.13
+R0023,Starbucks,Mumbai,Fast Food,4.1,248,134,111678.85,833.42,24.6
+R0114,Chaayos,Mumbai,North Indian,4.1,227,126,106674.92,846.63,23.79
+R0193,McDonald's,Delhi,Pizza,4.2,269,177,151476.84,855.8,16.36
+R0138,Domino's Pizza,Hyderabad,Cafe,4.2,268,171,146412.21,856.21,19.78
+R0168,Barbeque Nation,Chennai,Healthy,4.2,270,164,139768.14,852.24,21.48
+R0107,KFC,Bengaluru,North Indian,4.2,249,147,134835.22,917.25,23.29
+R0027,KFC,Pune,Fast Food,4.2,246,150,134390.74,895.94,21.95
+R0014,KFC,Mumbai,Pizza,4.2,247,149,130679.33,877.04,19.03
+R0153,Domino's Pizza,Pune,Cafe,4.2,246,154,129142.22,838.59,15.45
+R0075,Barbeque Nation,Gurugram,Fast Food,4.2,246,151,128329.49,849.86,19.92
+R0117,Behrouz Biryani,Mumbai,Pizza,4.2,228,146,127468.39,873.07,14.91
+R0074,Starbucks,Gurugram,North Indian,4.2,243,141,126234.28,895.28,18.93
+R0106,Biryani By Kilo,Pune,Pizza,4.2,263,155,125804.68,811.64,19.39
+R0147,Biryani By Kilo,Pune,Biryani,4.2,239,142,124022.22,873.4,23.01
+R0129,Biryani By Kilo,Hyderabad,Pizza,4.2,260,149,123705.74,830.24,21.15
+R0059,Pizza Hut,Hyderabad,Biryani,4.2,247,139,120041.18,863.61,19.84
+R0041,McDonald's,Noida,North Indian,4.2,235,142,118996.62,838.0,19.15
+R0087,Haldiram's,Bengaluru,Cafe,4.2,225,130,114149.11,878.07,20.0
+R0071,Behrouz Biryani,Bengaluru,Cafe,4.2,216,129,113487.63,879.75,23.15
+R0033,McDonald's,Chennai,Cafe,4.3,261,162,146366.48,903.5,20.31
+R0187,Pizza Hut,Chennai,North Indian,4.3,260,161,134273.97,834.0,19.62
+R0197,Subway,Hyderabad,Healthy,4.3,250,154,130249.97,845.78,21.6
+R0034,Pizza Hut,Noida,Healthy,4.3,259,152,129939.05,854.86,23.17
+R0132,Pizza Hut,Hyderabad,Healthy,4.3,236,146,125104.15,856.88,19.92
+R0189,Domino's Pizza,Delhi,Fast Food,4.3,242,150,122713.0,818.09,21.9
+R0169,Behrouz Biryani,Noida,Healthy,4.3,260,141,122134.07,866.2,23.85
+R0078,Biryani By Kilo,Hyderabad,Healthy,4.3,221,136,117828.3,866.38,17.65
+R0179,Subway,Delhi,Cafe,4.3,251,144,117216.16,814.0,20.72
+R0046,KFC,Delhi,North Indian,4.3,243,137,115403.0,842.36,25.93
+R0126,Haldiram's,Gurugram,Fast Food,4.3,254,132,112787.31,854.45,20.87
+R0186,Chaayos,Gurugram,Pizza,4.3,220,112,96453.89,861.2,22.73
+R0072,Biryani By Kilo,Bengaluru,Pizza,4.4,288,179,153289.99,856.37,21.53
+R0040,Behrouz Biryani,Gurugram,Cafe,4.4,286,172,151080.46,878.37,17.48
+R0004,KFC,Pune,Pizza,4.4,257,163,142717.44,875.57,20.62
+R0068,Barbeque Nation,Chennai,Biryani,4.4,275,158,138012.2,873.49,19.64
+R0185,Barbeque Nation,Chennai,Cafe,4.4,251,146,131468.95,900.47,26.29
+R0178,Behrouz Biryani,Chennai,North Indian,4.4,244,148,123883.31,837.05,19.26
+R0172,Subway,Hyderabad,Pizza,4.4,251,149,123216.95,826.96,19.52
+R0146,Starbucks,Delhi,Fast Food,4.4,243,150,122930.83,819.54,20.16
+R0021,Barbeque Nation,Mumbai,Fast Food,4.4,241,140,121466.17,867.62,24.9
+R0122,Barbeque Nation,Bengaluru,Healthy,4.4,254,142,120994.19,852.07,24.41
+R0070,Chaayos,Noida,Pizza,4.4,251,145,119725.37,825.69,18.73
+R0140,Subway,Gurugram,Biryani,4.4,226,131,117736.51,898.75,23.45
+R0104,Subway,Hyderabad,Fast Food,4.4,233,134,114270.83,852.77,15.88
+R0001,Chaayos,Hyderabad,Fast Food,4.5,247,160,143273.31,895.46,19.43
+R0036,Subway,Pune,Healthy,4.5,247,152,139142.57,915.41,18.62
+R0002,Chaayos,Gurugram,North Indian,4.5,242,157,134956.34,859.59,19.42
+R0038,Haldiram's,Mumbai,Pizza,4.5,251,157,134905.97,859.27,20.72
+R0141,Starbucks,Noida,Biryani,4.5,242,152,134244.0,883.18,19.01
+R0127,Domino's Pizza,Noida,Cafe,4.5,254,151,128741.74,852.59,21.26
+R0151,Domino's Pizza,Delhi,Healthy,4.5,233,137,127675.35,931.94,18.88
+R0148,Domino's Pizza,Chennai,North Indian,4.5,237,151,127230.47,842.59,15.61
+R0053,Starbucks,Chennai,Cafe,4.5,232,149,127059.9,852.75,21.12
+R0145,Behrouz Biryani,Bengaluru,Fast Food,4.5,251,142,124036.86,873.5,21.12
+R0080,McDonald's,Delhi,Fast Food,4.5,246,149,122492.19,822.1,20.33
+R0030,Chaayos,Noida,Cafe,4.5,230,137,122161.68,891.69,15.22
+R0061,Subway,Delhi,Biryani,4.5,245,147,122078.48,830.47,16.33
+R0019,Chaayos,Bengaluru,Pizza,4.5,245,143,119236.63,833.82,20.0
+R0091,Chaayos,Bengaluru,Pizza,4.5,244,144,117876.6,818.59,22.13
+R0084,Behrouz Biryani,Hyderabad,North Indian,4.5,221,136,114424.87,841.36,18.55
+R0171,Pizza Hut,Delhi,Fast Food,4.5,223,135,113249.05,838.88,21.52
+R0159,KFC,Gurugram,Pizza,4.6,272,185,159255.76,860.84,16.54
+R0116,Haldiram's,Delhi,Healthy,4.6,284,181,151305.14,835.94,19.01
+R0181,Subway,Hyderabad,Fast Food,4.6,251,156,142591.17,914.05,20.72
+R0031,Burger King,Chennai,North Indian,4.6,246,150,136340.59,908.94,18.7
+R0064,Chaayos,Delhi,Pizza,4.6,263,151,135655.52,898.38,25.1
+R0006,Burger King,Noida,Healthy,4.6,239,153,134003.76,875.84,16.74
+R0094,Domino's Pizza,Delhi,Healthy,4.6,244,154,129336.92,839.85,17.62
+R0007,Barbeque Nation,Hyderabad,Cafe,4.6,225,147,128263.7,872.54,16.89
+R0112,KFC,Pune,Healthy,4.6,249,147,127499.56,867.34,19.28
+R0136,Haldiram's,Delhi,North Indian,4.6,234,137,126601.74,924.1,22.22
+R0055,Chaayos,Bengaluru,Biryani,4.6,248,142,126407.15,890.19,21.37
+R0195,Burger King,Pune,North Indian,4.6,248,147,125827.26,855.97,18.95
+R0010,Burger King,Noida,Fast Food,4.6,252,144,125777.2,873.45,19.84
+R0076,McDonald's,Noida,Fast Food,4.6,248,149,124738.98,837.17,20.56
+R0043,Haldiram's,Bengaluru,North Indian,4.6,242,147,124104.51,844.25,20.66
+R0170,Barbeque Nation,Chennai,North Indian,4.6,258,145,122830.75,847.11,24.03
+R0188,Behrouz Biryani,Gurugram,Fast Food,4.6,231,132,117930.56,893.41,16.88
+R0035,Pizza Hut,Hyderabad,Biryani,4.6,235,141,114161.08,809.65,16.17
+R0017,Domino's Pizza,Chennai,Biryani,4.7,265,166,138947.26,837.03,18.87
+R0123,Domino's Pizza,Delhi,Fast Food,4.7,244,153,136952.18,895.11,15.57
+R0083,Starbucks,Chennai,Pizza,4.7,273,159,134112.22,843.47,19.78
+R0108,Behrouz Biryani,Hyderabad,North Indian,4.7,240,153,129172.24,844.26,17.5
+R0155,McDonald's,Noida,Cafe,4.7,267,146,127243.48,871.53,25.09
+R0069,Pizza Hut,Noida,Fast Food,4.7,230,137,121844.94,889.38,21.3
+R0113,Burger King,Mumbai,Healthy,4.7,238,141,121822.64,863.99,15.97
+R0067,Haldiram's,Delhi,Healthy,4.7,249,144,117094.02,813.15,19.28
+R0037,Barbeque Nation,Pune,North Indian,4.7,257,132,115809.07,877.34,23.35
+R0016,Burger King,Chennai,Pizza,4.7,248,133,109364.1,822.29,22.58
+R0011,Barbeque Nation,Pune,North Indian,4.8,266,171,148623.43,869.14,18.8
+R0164,Pizza Hut,Mumbai,Healthy,4.8,271,165,144973.19,878.63,21.4
+R0165,Chaayos,Noida,North Indian,4.8,266,161,141871.7,881.19,20.3
+R0086,Biryani By Kilo,Noida,Biryani,4.8,249,153,134774.11,880.88,20.88
+R0066,Domino's Pizza,Mumbai,Healthy,4.8,231,146,132578.88,908.07,17.75
+R0135,KFC,Noida,Fast Food,4.8,261,144,129001.23,895.84,21.07
+R0025,Haldiram's,Pune,Fast Food,4.8,241,141,128594.35,912.02,20.75
+R0173,Behrouz Biryani,Hyderabad,North Indian,4.8,237,150,127752.69,851.68,15.19
+R0191,Barbeque Nation,Chennai,Pizza,4.8,226,140,124441.89,888.87,21.68
+R0194,Haldiram's,Chennai,Fast Food,4.8,245,144,123342.37,856.54,27.35
+R0093,Haldiram's,Noida,Biryani,4.8,259,147,121228.51,824.68,20.08
+R0028,Haldiram's,Hyderabad,Fast Food,4.8,244,135,120519.45,892.74,22.13
+R0042,Chaayos,Chennai,North Indian,4.8,240,145,120351.58,830.01,19.17
+R0096,Burger King,Gurugram,Biryani,4.8,218,139,114826.67,826.09,19.27
+R0149,Barbeque Nation,Gurugram,Pizza,4.9,268,174,152614.85,877.1,19.4
+R0082,Chaayos,Hyderabad,Pizza,4.9,271,174,146257.94,840.56,14.76
+R0103,Haldiram's,Chennai,Pizza,4.9,284,169,145283.55,859.67,19.01
+R0020,Burger King,Noida,Fast Food,4.9,250,153,137850.57,900.98,20.0
+R0139,McDonald's,Bengaluru,North Indian,4.9,253,155,134766.44,869.46,18.97
+R0099,Chaayos,Pune,Fast Food,4.9,267,147,131389.33,893.8,24.72
+R0154,Behrouz Biryani,Pune,Biryani,4.9,245,145,131046.43,903.77,20.0
+R0176,Behrouz Biryani,Delhi,Pizza,4.9,261,147,130113.07,885.12,22.22
+R0115,Burger King,Gurugram,Biryani,4.9,253,151,130083.43,861.48,17.79
+R0166,Domino's Pizza,Hyderabad,Cafe,4.9,267,149,129179.39,866.98,20.97
+R0051,Burger King,Gurugram,Cafe,4.9,240,140,126840.79,906.01,20.0
+R0057,Behrouz Biryani,Bengaluru,Cafe,4.9,242,144,126164.82,876.14,18.6
+R0102,Starbucks,Noida,Fast Food,4.9,251,145,120921.39,833.94,18.73
+R0192,Haldiram's,Noida,Fast Food,5.0,276,169,149742.85,886.05,17.75
+R0060,Domino's Pizza,Hyderabad,Biryani,5.0,240,153,133748.56,874.17,20.42
+R0005,Pizza Hut,Mumbai,North Indian,5.0,266,154,131364.27,853.01,20.3
+R0018,Burger King,Chennai,Cafe,5.0,243,154,127960.76,830.91,16.05
+R0118,Barbeque Nation,Chennai,North Indian,5.0,253,144,120199.57,834.72,22.53

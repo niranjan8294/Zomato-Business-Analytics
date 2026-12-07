@@ -1,0 +1,6 @@
+﻿restaurant_id,restaurant_name,city,cuisine,rating,rating_band,total_orders,delivered_orders,cancelled_orders,refunded_orders,recognized_revenue,average_order_value,cancellation_rate_pct
+R0186,Chaayos,Gurugram,Pizza,4.3,Good,220,112,50,58,96453.89,861.2,22.73
+R0174,Barbeque Nation,Noida,Biryani,3.8,Average,220,116,49,55,106225.8,915.74,22.27
+R0114,Chaayos,Mumbai,North Indian,4.1,Good,227,126,54,47,106674.92,846.63,23.79
+R0016,Burger King,Chennai,Pizza,4.7,Excellent,248,133,56,59,109364.1,822.29,22.58
+R0044,Starbucks,Delhi,Pizza,3.6,Average,235,133,57,45,110931.92,834.07,24.26

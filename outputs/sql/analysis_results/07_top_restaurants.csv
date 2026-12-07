@@ -1,0 +1,21 @@
+﻿restaurant_id,restaurant_name,city,cuisine,rating,rating_band,total_orders,delivered_orders,cancelled_orders,refunded_orders,recognized_revenue,average_order_value,cancellation_rate_pct
+R0159,KFC,Gurugram,Pizza,4.6,Excellent,272,185,45,42,159255.76,860.84,16.54
+R0072,Biryani By Kilo,Bengaluru,Pizza,4.4,Good,288,179,62,47,153289.99,856.37,21.53
+R0149,Barbeque Nation,Gurugram,Pizza,4.9,Excellent,268,174,52,42,152614.85,877.1,19.4
+R0193,McDonald's,Delhi,Pizza,4.2,Good,269,177,44,48,151476.84,855.8,16.36
+R0116,Haldiram's,Delhi,Healthy,4.6,Excellent,284,181,54,49,151305.14,835.94,19.01
+R0058,KFC,Hyderabad,Cafe,3.7,Average,269,174,45,50,151266.51,869.35,16.73
+R0199,Burger King,Mumbai,Biryani,4.0,Good,268,171,53,44,151168.97,884.03,19.78
+R0040,Behrouz Biryani,Gurugram,Cafe,4.4,Good,286,172,50,64,151080.46,878.37,17.48
+R0192,Haldiram's,Noida,Fast Food,5.0,Excellent,276,169,49,58,149742.85,886.05,17.75
+R0062,Subway,Chennai,Pizza,3.6,Average,286,173,60,53,148661.47,859.31,20.98
+R0011,Barbeque Nation,Pune,North Indian,4.8,Excellent,266,171,50,45,148623.43,869.14,18.8
+R0138,Domino's Pizza,Hyderabad,Cafe,4.2,Good,268,171,53,44,146412.21,856.21,19.78
+R0033,McDonald's,Chennai,Cafe,4.3,Good,261,162,53,46,146366.48,903.5,20.31
+R0082,Chaayos,Hyderabad,Pizza,4.9,Excellent,271,174,40,57,146257.94,840.56,14.76
+R0158,Haldiram's,Noida,Cafe,3.8,Average,277,169,51,57,146108.03,864.54,18.41
+R0137,Pizza Hut,Chennai,Biryani,4.0,Good,274,168,57,49,145928.09,868.62,20.8
+R0103,Haldiram's,Chennai,Pizza,4.9,Excellent,284,169,54,61,145283.55,859.67,19.01
+R0164,Pizza Hut,Mumbai,Healthy,4.8,Excellent,271,165,58,48,144973.19,878.63,21.4
+R0008,Chaayos,Delhi,Pizza,3.7,Average,274,165,50,59,144835.89,877.79,18.25
+R0124,Barbeque Nation,Gurugram,Pizza,3.8,Average,266,153,55,58,143892.36,940.47,20.68

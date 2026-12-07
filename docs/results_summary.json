@@ -1,0 +1,16 @@
+{
+  "recognized_revenue": 25771171.16,
+  "delivered_orders": 29837,
+  "average_order_value": 863.73,
+  "cancellation_rate_pct": 20.19,
+  "refund_rate_pct": 20.14,
+  "revenue_lost_to_cancellation": 8692003.69,
+  "churned_customers": 2672,
+  "churn_rate_pct": 53.45,
+  "revenue_at_risk": 12400662.62,
+  "high_value_churned_customers": 362,
+  "top_20_customer_revenue_share_pct": 1.04,
+  "rating_revenue_correlation": 0.0242,
+  "coupon_aov_difference_pct": -9.26,
+  "coupon_retention_delta_percentage_points": 2.12
+}

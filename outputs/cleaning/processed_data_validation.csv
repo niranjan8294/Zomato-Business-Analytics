@@ -1,0 +1,23 @@
+﻿check,passed,details
+Order row count preserved,True,"50,000 processed vs 50,000 source"
+Restaurant row count preserved,True,200 processed vs 200 source
+Customer row count correctly adjusted,True,"5,000 processed vs 5,000 expected"
+Unique order IDs,True,0 duplicate IDs
+Unique customer IDs,True,0 duplicate IDs
+Unique restaurant IDs,True,0 duplicate IDs
+Customer referential integrity,True,0 unmatched order rows
+Restaurant referential integrity,True,0 unmatched order rows
+Net order value formula,True,net_order_value = order_amount - discount_amount
+Customer bill formula,True,customer_bill_value = net_order_value + delivery_fee
+Recognized revenue status rule,True,Non-delivered recognized revenue: 0.00
+Coupon rule,True,coupon_used_flag = 1 when discount_amount > 0
+Exactly one status flag per order,True,0 invalid rows
+Continuous date dimension,True,851 rows vs 851 expected
+Unknown customer mapping,True,10 mapped vs 10 expected
+Signup chronology flags preserved,True,"20,440 flagged vs 20,440 expected"
+Gross order value preserved,True,"44,956,472.56"
+Discount total preserved,True,"1,813,823.35"
+Delivery fee total preserved,True,"2,000,697.00"
+Customer revenue aggregates match orders,True,"Orders 25,771,171.16 vs customers 25,771,171.16"
+Customer order aggregates match orders,True,"Orders 50,000 vs customers 50,000"
+Valid customer activity labels,True,"Active, Churned, No Delivered Order"

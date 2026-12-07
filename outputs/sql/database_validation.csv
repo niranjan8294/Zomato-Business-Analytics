@@ -1,0 +1,10 @@
+﻿check,passed,details
+dim_customers row count,True,"5,000 rows; expected 5,000"
+dim_restaurants row count,True,200 rows; expected 200
+dim_date row count,True,851 rows; expected 851
+fact_orders row count,True,"50,000 rows; expected 50,000"
+SQLite integrity check,True,ok
+Foreign-key validation,True,0 violations
+Unique order IDs,True,0 duplicate order IDs
+Recognized revenue calculated,True,"INR 25,771,171.16"
+Analytical views created,True,3 of 3 views found

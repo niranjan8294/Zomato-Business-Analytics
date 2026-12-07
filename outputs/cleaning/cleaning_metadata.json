@@ -1,0 +1,25 @@
+{
+  "source_workbook": "C:\\Users\\AMEY SOMADE\\zomato-business-intelligence\\data\\raw\\Zomato_Order_Data.xlsx",
+  "source_customer_rows": 4999,
+  "source_restaurant_rows": 200,
+  "source_order_rows": 50000,
+  "processed_customer_rows": 5000,
+  "processed_restaurant_rows": 200,
+  "processed_order_rows": 50000,
+  "date_dimension_rows": 851,
+  "unknown_customer_order_count": 10,
+  "unmatched_source_customer_ids": [
+    "C00001"
+  ],
+  "orders_before_signup": 20440,
+  "raw_gross_order_value": 44956472.56,
+  "raw_total_discount": 1813823.35,
+  "raw_total_delivery_fee": 2000697.0,
+  "analysis_timestamp": "2026-04-30T22:51:00",
+  "churn_threshold_date": "2026-01-30T22:51:00",
+  "churn_inactivity_days": 90,
+  "repeat_customer_min_delivered_orders": 2,
+  "high_value_percentile": 0.8,
+  "high_value_revenue_threshold": 6998.02,
+  "coupon_retention_window_days": 90
+}

@@ -1,0 +1,23 @@
+ZOMATO PHASE 3 CLEANING REPORT
+========================================================================
+
+Source workbook: C:\Users\AMEY SOMADE\zomato-business-intelligence\data\raw\Zomato_Order_Data.xlsx
+Source rows: 4,999 customers, 200 restaurants, 50,000 orders
+Processed rows: 5,000 customers, 200 restaurants, 50,000 orders
+Unknown customer orders retained: 10
+Orders before signup flagged: 20,440
+Analysis timestamp: 2026-04-30T22:51:00
+Churn threshold date: 2026-01-30T22:51:00
+High-value revenue threshold: 6,998.02
+
+Created files:
+- data/processed/customers_clean.csv
+- data/processed/restaurants_clean.csv
+- data/processed/orders_clean.csv
+- data/processed/date_dimension.csv
+- outputs/cleaning/baseline_kpis.csv
+- outputs/cleaning/cleaning_summary.csv
+- outputs/cleaning/cleaning_metadata.json
+
+Next command:
+python scripts/03_validate_processed_data.py

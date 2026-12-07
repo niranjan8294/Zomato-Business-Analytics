@@ -1,0 +1,436 @@
+-- ============================================================
+-- ZOMATO POWER BI CORE MEASURES
+-- Expected table names:
+-- Orders, Customers, Restaurants, Date
+-- ============================================================
+
+-- Create a blank table in Power BI:
+-- Measure Table = DATATABLE("Measure", STRING, {{"Zomato KPIs"}})
+-- Store all measures in that table.
+
+-- ----------------------------
+-- ORDER AND REVENUE MEASURES
+-- ----------------------------
+
+Total Orders =
+DISTINCTCOUNT(Orders[order_id])
+
+Delivered Orders =
+CALCULATE(
+    [Total Orders],
+    Orders[order_status] = "Delivered"
+)
+
+Cancelled Orders =
+CALCULATE(
+    [Total Orders],
+    Orders[order_status] = "Cancelled"
+)
+
+Refunded Orders =
+CALCULATE(
+    [Total Orders],
+    Orders[order_status] = "Refunded"
+)
+
+Gross Order Value =
+SUM(Orders[gross_order_value])
+
+Total Discount =
+SUM(Orders[discount_amount])
+
+Delivery Fees =
+SUM(Orders[delivery_fee])
+
+Net Order Value =
+SUM(Orders[net_order_value])
+
+Recognized Revenue =
+SUM(Orders[recognized_revenue])
+
+Recognized Customer Bill =
+SUM(Orders[recognized_customer_bill])
+
+Revenue Lost to Cancellation =
+SUM(Orders[revenue_lost_to_cancellation])
+
+Average Order Value =
+DIVIDE(
+    [Recognized Revenue],
+    [Delivered Orders],
+    0
+)
+
+Average Customer Bill =
+DIVIDE(
+    [Recognized Customer Bill],
+    [Delivered Orders],
+    0
+)
+
+Delivered Order Rate =
+DIVIDE(
+    [Delivered Orders],
+    [Total Orders],
+    0
+)
+
+Cancellation Rate =
+DIVIDE(
+    [Cancelled Orders],
+    [Total Orders],
+    0
+)
+
+Refund Rate =
+DIVIDE(
+    [Refunded Orders],
+    [Total Orders],
+    0
+)
+
+Revenue Previous Month =
+CALCULATE(
+    [Recognized Revenue],
+    DATEADD('Date'[date], -1, MONTH)
+)
+
+Revenue MoM Change =
+[Recognized Revenue] - [Revenue Previous Month]
+
+Revenue MoM Growth % =
+DIVIDE(
+    [Revenue MoM Change],
+    [Revenue Previous Month],
+    0
+)
+
+Orders Previous Month =
+CALCULATE(
+    [Total Orders],
+    DATEADD('Date'[date], -1, MONTH)
+)
+
+Orders MoM Growth % =
+DIVIDE(
+    [Total Orders] - [Orders Previous Month],
+    [Orders Previous Month],
+    0
+)
+
+-- ----------------------------
+-- CUSTOMER MEASURES
+-- ----------------------------
+
+Total Customers =
+DISTINCTCOUNT(Customers[customer_id])
+
+Ordering Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[total_orders] > 0
+)
+
+Delivered Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[delivered_orders] > 0
+)
+
+Repeat Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[repeat_customer_flag] = 1
+)
+
+Repeat Customer Rate =
+DIVIDE(
+    [Repeat Customers],
+    [Delivered Customers],
+    0
+)
+
+Active Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[activity_status] = "Active"
+)
+
+Churned Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[churn_flag] = 1,
+    Customers[customer_id] <> "UNKNOWN_CUSTOMER"
+)
+
+Churn Rate =
+DIVIDE(
+    [Churned Customers],
+    [Ordering Customers],
+    0
+)
+
+Revenue at Risk =
+CALCULATE(
+    SUM(Customers[customer_recognized_revenue]),
+    Customers[churn_flag] = 1,
+    Customers[customer_id] <> "UNKNOWN_CUSTOMER"
+)
+
+High-Value Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[high_value_customer_flag] = 1
+)
+
+High-Value Churned Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[high_value_churned_flag] = 1
+)
+
+Average Customer Value =
+DIVIDE(
+    [Recognized Revenue],
+    [Delivered Customers],
+    0
+)
+
+Average Delivered Orders per Customer =
+DIVIDE(
+    [Delivered Orders],
+    [Delivered Customers],
+    0
+)
+
+Customer Revenue Rank =
+RANKX(
+    ALLSELECTED(Customers[customer_id]),
+    CALCULATE([Recognized Revenue]),
+    ,
+    DESC,
+    DENSE
+)
+
+Top 20 Customer Revenue =
+VAR TopCustomers =
+    TOPN(
+        20,
+        ALLSELECTED(Customers[customer_id]),
+        [Recognized Revenue],
+        DESC
+    )
+RETURN
+    CALCULATE(
+        [Recognized Revenue],
+        KEEPFILTERS(TopCustomers)
+    )
+
+Top 20 Revenue Contribution % =
+DIVIDE(
+    [Top 20 Customer Revenue],
+    CALCULATE(
+        [Recognized Revenue],
+        ALLSELECTED(Customers[customer_id])
+    ),
+    0
+)
+
+-- ----------------------------
+-- COUPON MEASURES
+-- ----------------------------
+
+Coupon Orders =
+CALCULATE(
+    [Total Orders],
+    Orders[coupon_used_flag] = 1
+)
+
+Non-Coupon Orders =
+CALCULATE(
+    [Total Orders],
+    Orders[coupon_used_flag] = 0
+)
+
+Coupon Usage Rate =
+DIVIDE(
+    [Coupon Orders],
+    [Total Orders],
+    0
+)
+
+Coupon Delivered Orders =
+CALCULATE(
+    [Delivered Orders],
+    Orders[coupon_used_flag] = 1
+)
+
+Non-Coupon Delivered Orders =
+CALCULATE(
+    [Delivered Orders],
+    Orders[coupon_used_flag] = 0
+)
+
+Coupon Revenue =
+CALCULATE(
+    [Recognized Revenue],
+    Orders[coupon_used_flag] = 1
+)
+
+Non-Coupon Revenue =
+CALCULATE(
+    [Recognized Revenue],
+    Orders[coupon_used_flag] = 0
+)
+
+Coupon AOV =
+DIVIDE(
+    [Coupon Revenue],
+    [Coupon Delivered Orders],
+    0
+)
+
+Non-Coupon AOV =
+DIVIDE(
+    [Non-Coupon Revenue],
+    [Non-Coupon Delivered Orders],
+    0
+)
+
+Coupon-Acquired Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[first_delivered_order_coupon_flag] = 1,
+    Customers[delivered_orders] > 0
+)
+
+Coupon-Acquired Retained Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[first_delivered_order_coupon_flag] = 1,
+    Customers[second_order_within_90_days_flag] = 1
+)
+
+Coupon 90-Day Retention Rate =
+DIVIDE(
+    [Coupon-Acquired Retained Customers],
+    [Coupon-Acquired Customers],
+    0
+)
+
+Non-Coupon-Acquired Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[first_delivered_order_coupon_flag] = 0,
+    Customers[delivered_orders] > 0
+)
+
+Non-Coupon-Acquired Retained Customers =
+CALCULATE(
+    DISTINCTCOUNT(Customers[customer_id]),
+    Customers[first_delivered_order_coupon_flag] = 0,
+    Customers[second_order_within_90_days_flag] = 1
+)
+
+Non-Coupon 90-Day Retention Rate =
+DIVIDE(
+    [Non-Coupon-Acquired Retained Customers],
+    [Non-Coupon-Acquired Customers],
+    0
+)
+
+-- ----------------------------
+-- RESTAURANT MEASURES
+-- ----------------------------
+
+Restaurant Revenue =
+[Recognized Revenue]
+
+Restaurant Delivered Orders =
+[Delivered Orders]
+
+Restaurant AOV =
+[Average Order Value]
+
+Restaurant Cancellation Rate =
+[Cancellation Rate]
+
+Restaurant Revenue Rank =
+RANKX(
+    ALLSELECTED(Restaurants[restaurant_id]),
+    [Restaurant Revenue],
+    ,
+    DESC,
+    DENSE
+)
+
+Bottom Restaurant Revenue Rank =
+RANKX(
+    ALLSELECTED(Restaurants[restaurant_id]),
+    [Restaurant Revenue],
+    ,
+    ASC,
+    DENSE
+)
+
+-- ----------------------------
+-- MANAGEMENT DISPLAY MEASURES
+-- ----------------------------
+
+Selected Date Range =
+VAR StartDate = MIN('Date'[date])
+VAR EndDate = MAX('Date'[date])
+RETURN
+    FORMAT(StartDate, "dd MMM yyyy")
+    & " – "
+    & FORMAT(EndDate, "dd MMM yyyy")
+
+Selected City =
+VAR CustomerCity =
+    SELECTEDVALUE(Customers[city])
+VAR RestaurantCity =
+    SELECTEDVALUE(Restaurants[city])
+RETURN
+    SWITCH(
+        TRUE(),
+        NOT ISBLANK(CustomerCity), CustomerCity,
+        NOT ISBLANK(RestaurantCity), RestaurantCity,
+        "All Cities"
+    )
+
+Revenue Status =
+VAR Growth = [Revenue MoM Growth %]
+RETURN
+    SWITCH(
+        TRUE(),
+        ISBLANK([Revenue Previous Month]), "No previous month",
+        Growth > 0.05, "Strong growth",
+        Growth > 0, "Moderate growth",
+        Growth = 0, "No change",
+        Growth > -0.05, "Moderate decline",
+        "Strong decline"
+    )
+
+Executive Summary =
+VAR RevenueText =
+    FORMAT([Recognized Revenue], "₹#,##0.0,,M")
+VAR OrderText =
+    FORMAT([Delivered Orders], "#,##0")
+VAR AOVText =
+    FORMAT([Average Order Value], "₹#,##0")
+VAR CancelText =
+    FORMAT([Cancellation Rate], "0.0%")
+VAR ChurnText =
+    FORMAT([Churn Rate], "0.0%")
+RETURN
+    "Recognized revenue is "
+    & RevenueText
+    & " from "
+    & OrderText
+    & " delivered orders, with an AOV of "
+    & AOVText
+    & ". Cancellation rate is "
+    & CancelText
+    & " and customer churn is "
+    & ChurnText
+    & "."

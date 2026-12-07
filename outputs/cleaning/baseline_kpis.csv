@@ -1,0 +1,19 @@
+﻿kpi_name,value,display_format
+Total Orders,50000.0,Whole number
+Delivered Orders,29837.0,Whole number
+Cancelled Orders,10095.0,Whole number
+Refunded Orders,10068.0,Whole number
+Cancellation Rate,0.2019,Percentage
+Refund Rate,0.20136,Percentage
+Recognized Revenue,25771171.16,Currency
+Average Order Value,863.73,Currency
+Coupon Orders,20128.0,Whole number
+Coupon Usage Rate,0.40256,Percentage
+Ordering Customers,5000.0,Whole number
+Delivered Customers,4991.0,Whole number
+Repeat Customers,4915.0,Whole number
+Repeat Customer Rate,0.9847725906631938,Percentage
+Churned Customers,2672.0,Whole number
+Churn Rate,0.5344,Percentage
+Revenue at Risk,12400662.62,Currency
+High-Value Churned Customers,362.0,Whole number

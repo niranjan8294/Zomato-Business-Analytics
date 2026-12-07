@@ -1,0 +1,21 @@
+﻿restaurant_id,restaurant_name,city,cuisine,total_orders,cancelled_orders,cancellation_rate_pct
+R0194,Haldiram's,Chennai,Fast Food,245,67,27.35
+R0185,Barbeque Nation,Chennai,Cafe,251,66,26.29
+R0120,Biryani By Kilo,Hyderabad,North Indian,222,58,26.13
+R0046,KFC,Delhi,North Indian,243,63,25.93
+R0064,Chaayos,Delhi,Pizza,263,66,25.1
+R0155,McDonald's,Noida,Cafe,267,67,25.09
+R0049,Barbeque Nation,Bengaluru,Fast Food,240,60,25.0
+R0022,Behrouz Biryani,Chennai,North Indian,245,61,24.9
+R0021,Barbeque Nation,Mumbai,Fast Food,241,60,24.9
+R0099,Chaayos,Pune,Fast Food,267,66,24.72
+R0023,Starbucks,Mumbai,Fast Food,248,61,24.6
+R0122,Barbeque Nation,Bengaluru,Healthy,254,62,24.41
+R0101,Chaayos,Mumbai,Biryani,272,66,24.26
+R0044,Starbucks,Delhi,Pizza,235,57,24.26
+R0170,Barbeque Nation,Chennai,North Indian,258,62,24.03
+R0125,Biryani By Kilo,Noida,Cafe,259,62,23.94
+R0169,Behrouz Biryani,Noida,Healthy,260,62,23.85
+R0198,McDonald's,Bengaluru,Healthy,281,67,23.84
+R0114,Chaayos,Mumbai,North Indian,227,54,23.79
+R0100,Burger King,Chennai,Fast Food,270,64,23.7

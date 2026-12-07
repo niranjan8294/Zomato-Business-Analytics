@@ -1,0 +1,37 @@
+﻿category,kpi_name,business_definition,calculation,filter_context,display_format,notes
+Revenue,Gross Order Value,Value before discounts,SUM(order_amount),All selected orders,Currency,Demand indicator
+Revenue,Net Order Value,Order value after discount,order_amount - discount_amount,Row level,Currency,Excludes delivery fee
+Revenue,Recognized Revenue,Net value of delivered orders,SUM(Net Order Value) where status = Delivered,Delivered orders,Currency,Primary revenue KPI
+Revenue,Customer Bill Value,Delivered net value plus delivery fee,SUM(Net Order Value + delivery_fee),Delivered orders,Currency,Customer payment view
+Revenue,Average Order Value,Average recognized revenue per delivered order,Recognized Revenue / Delivered Orders,Delivered orders,Currency,Primary AOV
+Revenue,Revenue MoM Growth %,Monthly recognized revenue change,(Current Month - Previous Month) / Previous Month,Delivered orders,Percentage,Requires Date table
+Revenue,Revenue Lost to Cancellation,Potential value of cancelled orders,SUM(Net Order Value) where status = Cancelled,Cancelled orders,Currency,Potential loss
+Customer,Ordering Customers,Customers with at least one order,DISTINCTCOUNT(customer_id),Selected period,Whole number,
+Customer,Delivered Customers,Customers with at least one delivered order,DISTINCTCOUNT(customer_id),Delivered orders,Whole number,
+Customer,Repeat Customers,Customers with at least two delivered orders,Count customers where delivered orders >= 2,Customer lifetime,Whole number,
+Customer,Repeat Customer Rate,Share of delivered customers who repeat,Repeat Customers / Delivered Customers,Customer lifetime,Percentage,
+Customer,Customer Revenue,Recognized revenue by customer,SUM(Recognized Revenue),Customer context,Currency,
+Customer,Top 20 Revenue,Recognized revenue from top 20 customers,SUM revenue of customer ranks 1–20,Customer lifetime,Currency,
+Customer,Top 20 Revenue Contribution %,Revenue concentration among top customers,Top 20 Revenue / Total Recognized Revenue,Customer lifetime,Percentage,
+Customer,Average Customer Value,Average revenue per delivered customer,Recognized Revenue / Delivered Customers,Selected context,Currency,
+Coupon,Coupon Orders,Orders with a positive discount,COUNT orders where discount_amount > 0,All selected orders,Whole number,
+Coupon,Coupon Usage Rate,Share of orders using coupons,Coupon Orders / Total Orders,All selected orders,Percentage,
+Coupon,Coupon AOV,AOV of delivered coupon orders,Coupon Recognized Revenue / Delivered Coupon Orders,Delivered coupon orders,Currency,
+Coupon,Non-Coupon AOV,AOV of delivered non-coupon orders,Non-Coupon Recognized Revenue / Delivered Non-Coupon Orders,Delivered non-coupon orders,Currency,
+Coupon,90-Day Coupon Retention,Second delivered order within 90 days after a coupon first order,Retained coupon-acquired customers / coupon-acquired customers,Customer cohort,Percentage,Observational
+Restaurant,Restaurant Revenue,Recognized revenue by restaurant,SUM(Recognized Revenue),Restaurant context,Currency,
+Restaurant,Restaurant Orders,Delivered orders by restaurant,COUNT delivered orders,Restaurant context,Whole number,
+Restaurant,Restaurant AOV,Average recognized value by restaurant,Restaurant Revenue / Restaurant Orders,Delivered orders,Currency,
+Restaurant,Restaurant Cancellation Rate,Share of restaurant orders cancelled,Cancelled Restaurant Orders / Total Restaurant Orders,Restaurants with >=20 orders for ranking,Percentage,
+Operations,Total Orders,All order records,COUNT(order_id),Selected context,Whole number,
+Operations,Delivered Orders,Orders marked Delivered,COUNT orders where status = Delivered,Selected context,Whole number,
+Operations,Cancelled Orders,Orders marked Cancelled,COUNT orders where status = Cancelled,Selected context,Whole number,
+Operations,Refunded Orders,Orders marked Refunded,COUNT orders where status = Refunded,Selected context,Whole number,
+Operations,Cancellation Rate,Share of all orders cancelled,Cancelled Orders / Total Orders,Selected context,Percentage,
+Operations,Refund Rate,Share of all orders refunded,Refunded Orders / Total Orders,Selected context,Percentage,
+Operations,Delivered Order Rate,Share of all orders delivered,Delivered Orders / Total Orders,Selected context,Percentage,
+Churn,Active Customers,Customers active within 90 days of the analysis date,Count where days since last delivered order <= 90,Customer lifetime,Whole number,
+Churn,Churned Customers,Customers inactive for more than 90 days,Count where days since last delivered order > 90,Customer lifetime,Whole number,
+Churn,Churn Rate,Share of ordering customers classified as churned,Churned Customers / Customers with at least one order,Customer lifetime,Percentage,
+Churn,Revenue at Risk,Historical recognized revenue from churned customers,SUM customer revenue where churn status = Churned,Customer lifetime,Currency,Not guaranteed future loss
+Churn,High-Value Churned Customers,Churned customers in the top 20% by customer revenue,Count churned customers above 80th revenue percentile,Customer lifetime,Whole number,

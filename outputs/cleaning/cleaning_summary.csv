@@ -1,0 +1,10 @@
+﻿metric,value
+Processed customer rows,5000
+Processed restaurant rows,200
+Processed order rows,50000
+Date dimension rows,851
+Unknown customer orders,10
+Orders before signup,20440
+Active customers,2328
+Churned customers,2672
+High-value churned customers,362

@@ -1,0 +1,2 @@
+﻿total_orders,delivered_orders,cancelled_orders,refunded_orders,cancellation_rate_pct,refund_rate_pct,revenue_lost_to_cancellation
+50000,29837,10095,10068,20.19,20.14,8692003.69

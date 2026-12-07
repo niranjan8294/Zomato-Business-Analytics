@@ -1,0 +1,35 @@
+{
+  "project_name": "Zomato Customer, Revenue and Churn Analytics",
+  "currency": "INR",
+  "unknown_customer": {
+    "customer_id": "UNKNOWN_CUSTOMER",
+    "customer_name": "Unknown Customer",
+    "city": "Unknown",
+    "acquisition_channel": "Unknown"
+  },
+  "order_status_rules": {
+    "recognized_revenue_status": "Delivered",
+    "cancelled_status": "Cancelled",
+    "refunded_status": "Refunded"
+  },
+  "customer_rules": {
+    "repeat_customer_min_delivered_orders": 2,
+    "churn_inactivity_days": 90,
+    "high_value_percentile": 0.8,
+    "coupon_retention_window_days": 90
+  },
+  "restaurant_rules": {
+    "minimum_orders_for_cancellation_ranking": 20,
+    "rating_bands": {
+      "Average": "3.5 <= rating < 4.0",
+      "Good": "4.0 <= rating < 4.5",
+      "Excellent": "4.5 <= rating <= 5.0"
+    }
+  },
+  "data_quality_rules": {
+    "preserve_raw_files": true,
+    "replace_missing_customer_keys_with_unknown": true,
+    "use_first_order_date_for_cohort_analysis": true,
+    "preserve_original_signup_time": true
+  }
+}

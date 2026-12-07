@@ -1,0 +1,363 @@
+﻿customer_id,customer_name,city,acquisition_channel,delivered_orders,days_since_last_delivered_order,customer_revenue
+C03054,Rahul Sharma,Noida,Google Ads,13,97,12737.34
+C02364,Neha Singh,Noida,Instagram Ads,12,104,12707.42
+C04768,Neha Singh,Pune,Google Ads,13,156,12232.3
+C04595,Priya Verma,Mumbai,Organic,10,124,11985.01
+C01535,Rohan Agarwal,Pune,Instagram Ads,14,92,11921.51
+C03961,Neha Singh,Noida,Google Ads,10,103,11840.8
+C00714,Ananya Mishra,Bengaluru,Google Ads,14,98,11829.67
+C03220,Priya Verma,Chennai,Instagram Ads,14,254,11811.79
+C01029,Amit Kumar,Mumbai,Organic,11,99,11546.59
+C02582,Priya Verma,Delhi,Google Ads,11,111,11508.88
+C03225,Rahul Sharma,Bengaluru,Organic,13,288,11355.91
+C00522,Priya Verma,Chennai,Referral,14,259,11050.71
+C04641,Ananya Mishra,Pune,Whatsapp Campaign,10,136,10903.49
+C01345,Sneha Patel,Hyderabad,Organic,10,179,10826.81
+C02010,Neha Singh,Bengaluru,Instagram Ads,13,150,10805.45
+C04464,Priya Verma,Chennai,Referral,10,110,10796.2
+C00638,Amit Kumar,Delhi,Referral,12,113,10717.86
+C00255,Arjun Gupta,Bengaluru,Whatsapp Campaign,12,100,10653.2
+C00547,Neha Singh,Hyderabad,Instagram Ads,12,144,10641.63
+C03436,Neha Singh,Pune,Organic,11,110,10581.14
+C02359,Arjun Gupta,Gurugram,Instagram Ads,11,305,10560.71
+C03303,Ananya Mishra,Mumbai,Organic,12,159,10473.73
+C01013,Rahul Sharma,Pune,Google Ads,9,248,10362.6
+C00277,Arjun Gupta,Pune,Whatsapp Campaign,11,171,10332.46
+C01872,Amit Kumar,Bengaluru,Google Ads,12,201,10314.54
+C04319,Sneha Patel,Gurugram,Organic,11,92,10293.08
+C02981,Ananya Mishra,Gurugram,Whatsapp Campaign,10,150,10279.11
+C01805,Priya Verma,Pune,Organic,12,206,10269.0
+C01445,Arjun Gupta,Gurugram,Google Ads,10,104,10257.09
+C02014,Sneha Patel,Gurugram,Google Ads,13,157,10246.61
+C03343,Priya Verma,Pune,Google Ads,10,351,10216.75
+C03581,Arjun Gupta,Pune,Whatsapp Campaign,11,156,10189.77
+C03736,Ananya Mishra,Hyderabad,Whatsapp Campaign,9,150,10184.93
+C01653,Rahul Sharma,Chennai,Referral,13,130,10122.65
+C01596,Sneha Patel,Pune,Instagram Ads,9,159,10035.33
+C00591,Priya Verma,Gurugram,Organic,13,117,10010.21
+C04037,Rahul Sharma,Delhi,Google Ads,12,166,9978.47
+C04061,Rahul Sharma,Pune,Whatsapp Campaign,10,186,9977.45
+C04585,Ananya Mishra,Hyderabad,Google Ads,10,138,9963.5
+C00332,Neha Singh,Gurugram,Whatsapp Campaign,9,167,9942.55
+C01000,Arjun Gupta,Gurugram,Organic,11,160,9941.27
+C03779,Amit Kumar,Pune,Instagram Ads,9,230,9896.16
+C03966,Ananya Mishra,Hyderabad,Instagram Ads,10,291,9875.23
+C02180,Arjun Gupta,Bengaluru,Instagram Ads,12,304,9868.99
+C02178,Arjun Gupta,Noida,Instagram Ads,11,136,9865.01
+C00295,Rohan Agarwal,Gurugram,Organic,11,130,9849.58
+C00823,Rahul Sharma,Delhi,Whatsapp Campaign,11,132,9830.33
+C01227,Priya Verma,Chennai,Referral,10,233,9823.61
+C00207,Rahul Sharma,Hyderabad,Referral,11,148,9818.84
+C04443,Neha Singh,Pune,Organic,11,211,9789.72
+C04841,Rahul Sharma,Gurugram,Referral,12,188,9770.97
+C04902,Ananya Mishra,Pune,Google Ads,9,135,9716.43
+C04915,Ananya Mishra,Chennai,Instagram Ads,9,102,9667.09
+C01940,Ananya Mishra,Mumbai,Google Ads,12,173,9642.82
+C02458,Rahul Sharma,Bengaluru,Instagram Ads,11,157,9624.54
+C01414,Neha Singh,Gurugram,Organic,9,269,9594.07
+C04436,Ananya Mishra,Bengaluru,Whatsapp Campaign,12,244,9587.03
+C02814,Amit Kumar,Gurugram,Google Ads,9,116,9561.58
+C02299,Neha Singh,Pune,Organic,11,162,9527.63
+C03310,Rohan Agarwal,Gurugram,Google Ads,10,137,9509.0
+C01678,Amit Kumar,Gurugram,Whatsapp Campaign,10,261,9505.98
+C02581,Amit Kumar,Delhi,Instagram Ads,10,153,9490.45
+C02757,Neha Singh,Mumbai,Google Ads,10,92,9488.08
+C00302,Arjun Gupta,Pune,Instagram Ads,10,181,9487.79
+C03040,Priya Verma,Hyderabad,Referral,12,179,9471.87
+C01800,Rohan Agarwal,Pune,Google Ads,9,105,9430.99
+C02081,Amit Kumar,Gurugram,Organic,9,264,9355.79
+C03573,Sneha Patel,Hyderabad,Google Ads,10,126,9355.53
+C02880,Rahul Sharma,Gurugram,Organic,10,170,9352.29
+C02191,Priya Verma,Delhi,Instagram Ads,8,173,9350.42
+C03584,Rahul Sharma,Hyderabad,Organic,10,130,9346.53
+C04113,Amit Kumar,Bengaluru,Google Ads,9,105,9318.76
+C04354,Priya Verma,Pune,Organic,12,305,9311.93
+C02309,Rahul Sharma,Delhi,Instagram Ads,9,171,9307.92
+C02613,Rohan Agarwal,Gurugram,Referral,12,115,9296.24
+C03061,Ananya Mishra,Noida,Whatsapp Campaign,10,130,9268.77
+C04512,Neha Singh,Pune,Google Ads,11,110,9227.53
+C00599,Neha Singh,Bengaluru,Google Ads,10,274,9213.48
+C02977,Arjun Gupta,Chennai,Google Ads,11,364,9202.98
+C02057,Rahul Sharma,Hyderabad,Organic,10,140,9172.08
+C03365,Rahul Sharma,Noida,Instagram Ads,11,114,9171.15
+C02807,Rohan Agarwal,Chennai,Organic,8,170,9149.42
+C01235,Neha Singh,Noida,Organic,9,317,9148.31
+C01691,Priya Verma,Gurugram,Whatsapp Campaign,11,143,9137.72
+C01321,Sneha Patel,Mumbai,Organic,8,92,9134.41
+C02355,Amit Kumar,Mumbai,Organic,9,143,9069.4
+C01410,Rahul Sharma,Delhi,Instagram Ads,9,322,9065.34
+C02315,Ananya Mishra,Gurugram,Instagram Ads,8,231,9061.9
+C03508,Ananya Mishra,Hyderabad,Organic,9,137,9044.8
+C02651,Arjun Gupta,Mumbai,Google Ads,9,226,9024.44
+C00687,Sneha Patel,Chennai,Google Ads,8,238,9012.98
+C01833,Amit Kumar,Pune,Organic,8,137,9003.25
+C03481,Rohan Agarwal,Delhi,Organic,8,296,8996.06
+C01478,Arjun Gupta,Hyderabad,Whatsapp Campaign,12,181,8988.5
+C01713,Rahul Sharma,Delhi,Google Ads,10,121,8978.98
+C00071,Ananya Mishra,Hyderabad,Whatsapp Campaign,10,122,8975.33
+C02673,Priya Verma,Bengaluru,Referral,10,197,8974.59
+C00299,Rohan Agarwal,Bengaluru,Google Ads,10,177,8966.93
+C01386,Sneha Patel,Gurugram,Organic,8,130,8965.57
+C01081,Ananya Mishra,Chennai,Organic,9,134,8917.62
+C02751,Sneha Patel,Pune,Referral,11,142,8915.6
+C04609,Ananya Mishra,Chennai,Instagram Ads,11,225,8874.11
+C03903,Ananya Mishra,Noida,Organic,10,118,8870.78
+C03846,Amit Kumar,Mumbai,Instagram Ads,12,110,8859.1
+C03346,Rohan Agarwal,Delhi,Organic,10,119,8857.31
+C01086,Ananya Mishra,Mumbai,Whatsapp Campaign,11,185,8837.06
+C00929,Amit Kumar,Gurugram,Whatsapp Campaign,9,119,8835.35
+C02154,Rahul Sharma,Gurugram,Referral,10,191,8815.33
+C04295,Priya Verma,Chennai,Organic,10,159,8803.3
+C00205,Ananya Mishra,Pune,Referral,10,99,8798.36
+C01865,Ananya Mishra,Bengaluru,Whatsapp Campaign,8,120,8798.03
+C00319,Rahul Sharma,Chennai,Whatsapp Campaign,8,150,8792.74
+C03684,Arjun Gupta,Bengaluru,Organic,9,141,8768.9
+C00901,Rahul Sharma,Bengaluru,Google Ads,10,156,8737.37
+C02876,Rahul Sharma,Delhi,Google Ads,12,124,8735.27
+C02072,Sneha Patel,Chennai,Organic,9,142,8734.57
+C03096,Amit Kumar,Bengaluru,Organic,8,124,8699.55
+C03551,Sneha Patel,Delhi,Referral,9,93,8690.81
+C03179,Arjun Gupta,Noida,Whatsapp Campaign,8,125,8686.08
+C01696,Rohan Agarwal,Noida,Whatsapp Campaign,8,307,8667.15
+C04752,Arjun Gupta,Pune,Referral,10,106,8660.35
+C02648,Rohan Agarwal,Noida,Referral,9,94,8657.69
+C02148,Rahul Sharma,Gurugram,Whatsapp Campaign,8,129,8650.38
+C01634,Neha Singh,Pune,Whatsapp Campaign,9,148,8641.23
+C02365,Priya Verma,Chennai,Whatsapp Campaign,9,163,8625.24
+C04209,Rohan Agarwal,Hyderabad,Referral,9,169,8590.63
+C02871,Arjun Gupta,Pune,Organic,11,347,8581.85
+C04378,Amit Kumar,Pune,Organic,8,129,8581.52
+C02861,Arjun Gupta,Chennai,Google Ads,7,126,8568.44
+C01946,Amit Kumar,Chennai,Organic,8,131,8566.26
+C00590,Rohan Agarwal,Pune,Google Ads,11,124,8565.21
+C03175,Rohan Agarwal,Bengaluru,Instagram Ads,9,150,8564.79
+C01361,Rahul Sharma,Noida,Google Ads,10,262,8553.0
+C02160,Priya Verma,Mumbai,Organic,8,211,8536.56
+C04631,Amit Kumar,Delhi,Whatsapp Campaign,8,114,8526.76
+C01431,Sneha Patel,Bengaluru,Google Ads,9,117,8518.09
+C03839,Arjun Gupta,Hyderabad,Google Ads,8,195,8500.17
+C04862,Neha Singh,Chennai,Referral,8,99,8494.28
+C04262,Neha Singh,Noida,Organic,9,99,8470.69
+C01856,Neha Singh,Noida,Whatsapp Campaign,11,116,8465.51
+C01903,Ananya Mishra,Mumbai,Organic,9,141,8461.62
+C03959,Priya Verma,Gurugram,Organic,10,175,8453.88
+C03295,Rohan Agarwal,Noida,Google Ads,9,138,8446.01
+C01390,Ananya Mishra,Delhi,Referral,8,109,8433.89
+C04402,Rahul Sharma,Bengaluru,Organic,10,172,8422.13
+C01479,Rohan Agarwal,Mumbai,Referral,8,127,8420.7
+C04926,Neha Singh,Bengaluru,Google Ads,7,105,8411.31
+C04496,Priya Verma,Delhi,Google Ads,8,93,8410.42
+C02054,Sneha Patel,Noida,Whatsapp Campaign,9,134,8407.44
+C01894,Rohan Agarwal,Hyderabad,Referral,10,230,8398.24
+C04516,Rohan Agarwal,Chennai,Organic,9,121,8396.25
+C01850,Rohan Agarwal,Mumbai,Organic,10,109,8388.31
+C03468,Priya Verma,Hyderabad,Instagram Ads,9,162,8385.84
+C02786,Sneha Patel,Pune,Instagram Ads,9,200,8375.8
+C01012,Rohan Agarwal,Noida,Referral,9,105,8358.73
+C02811,Sneha Patel,Pune,Google Ads,7,405,8353.61
+C02606,Amit Kumar,Hyderabad,Instagram Ads,11,100,8352.3
+C02267,Rahul Sharma,Noida,Instagram Ads,9,150,8342.41
+C02552,Ananya Mishra,Chennai,Google Ads,9,183,8319.59
+C03012,Rohan Agarwal,Pune,Instagram Ads,7,315,8288.3
+C02587,Rahul Sharma,Chennai,Whatsapp Campaign,9,101,8287.53
+C04589,Priya Verma,Chennai,Google Ads,8,158,8280.12
+C03825,Rohan Agarwal,Hyderabad,Instagram Ads,8,103,8255.83
+C01353,Ananya Mishra,Mumbai,Whatsapp Campaign,8,165,8253.61
+C04236,Rahul Sharma,Hyderabad,Organic,8,116,8253.55
+C01743,Amit Kumar,Noida,Google Ads,9,177,8247.59
+C00884,Sneha Patel,Mumbai,Instagram Ads,9,252,8247.1
+C02098,Sneha Patel,Delhi,Referral,8,156,8221.05
+C04294,Rohan Agarwal,Mumbai,Whatsapp Campaign,10,116,8220.85
+C01858,Rahul Sharma,Mumbai,Google Ads,10,91,8209.54
+C01036,Sneha Patel,Hyderabad,Referral,11,135,8201.83
+C01919,Sneha Patel,Mumbai,Instagram Ads,10,132,8189.95
+C01555,Arjun Gupta,Gurugram,Whatsapp Campaign,8,96,8182.23
+C01592,Arjun Gupta,Gurugram,Organic,9,147,8171.61
+C03267,Rahul Sharma,Gurugram,Referral,9,201,8166.27
+C02033,Neha Singh,Gurugram,Referral,8,95,8110.9
+C01666,Arjun Gupta,Hyderabad,Instagram Ads,7,418,8098.85
+C00743,Neha Singh,Noida,Whatsapp Campaign,10,106,8084.43
+C00641,Rohan Agarwal,Mumbai,Referral,10,104,8068.24
+C00610,Rahul Sharma,Delhi,Referral,9,330,8061.32
+C00791,Amit Kumar,Bengaluru,Referral,7,329,8056.35
+C01340,Sneha Patel,Gurugram,Organic,7,113,8043.52
+C01809,Priya Verma,Chennai,Referral,8,225,8034.0
+C00607,Priya Verma,Noida,Referral,10,93,8030.71
+C02825,Amit Kumar,Pune,Referral,8,139,8030.13
+C03112,Rohan Agarwal,Mumbai,Referral,9,164,8020.4
+C04958,Rahul Sharma,Hyderabad,Whatsapp Campaign,9,192,8011.33
+C03687,Amit Kumar,Noida,Instagram Ads,8,437,8009.57
+C00235,Rohan Agarwal,Hyderabad,Whatsapp Campaign,8,158,8007.22
+C01250,Neha Singh,Pune,Whatsapp Campaign,10,170,8000.16
+C02647,Arjun Gupta,Bengaluru,Google Ads,8,202,7992.24
+C00226,Amit Kumar,Pune,Referral,8,182,7989.26
+C00123,Neha Singh,Chennai,Instagram Ads,9,121,7965.53
+C02747,Arjun Gupta,Chennai,Referral,8,106,7963.6
+C01221,Priya Verma,Delhi,Instagram Ads,9,99,7962.05
+C02061,Rahul Sharma,Pune,Instagram Ads,10,162,7940.97
+C04661,Sneha Patel,Bengaluru,Organic,9,120,7937.33
+C04452,Neha Singh,Gurugram,Instagram Ads,8,270,7926.38
+C02163,Priya Verma,Gurugram,Organic,8,178,7919.37
+C04556,Arjun Gupta,Pune,Referral,8,199,7911.81
+C01725,Arjun Gupta,Noida,Organic,7,99,7907.46
+C01049,Rahul Sharma,Delhi,Organic,11,163,7900.05
+C04857,Priya Verma,Pune,Referral,8,122,7899.02
+C01935,Rohan Agarwal,Chennai,Whatsapp Campaign,9,105,7895.05
+C00013,Rohan Agarwal,Noida,Whatsapp Campaign,9,97,7893.97
+C03742,Arjun Gupta,Noida,Organic,9,367,7891.29
+C03256,Sneha Patel,Pune,Google Ads,9,129,7872.19
+C00685,Sneha Patel,Delhi,Instagram Ads,10,139,7855.06
+C00503,Arjun Gupta,Bengaluru,Organic,8,135,7853.62
+C00920,Ananya Mishra,Gurugram,Organic,8,98,7843.26
+C01152,Priya Verma,Bengaluru,Organic,8,138,7833.89
+C02409,Amit Kumar,Delhi,Whatsapp Campaign,10,225,7827.49
+C00244,Ananya Mishra,Gurugram,Google Ads,7,131,7822.01
+C01625,Priya Verma,Bengaluru,Organic,9,134,7815.17
+C02820,Priya Verma,Chennai,Whatsapp Campaign,8,224,7814.06
+C04004,Amit Kumar,Hyderabad,Instagram Ads,7,212,7803.0
+C03603,Ananya Mishra,Pune,Referral,9,121,7787.08
+C04790,Arjun Gupta,Pune,Organic,9,170,7781.97
+C00717,Rohan Agarwal,Gurugram,Instagram Ads,7,371,7778.82
+C03773,Amit Kumar,Gurugram,Organic,9,113,7765.79
+C00025,Priya Verma,Pune,Whatsapp Campaign,8,372,7757.71
+C04073,Arjun Gupta,Noida,Organic,8,210,7753.54
+C00500,Amit Kumar,Bengaluru,Referral,8,96,7745.75
+C02363,Neha Singh,Chennai,Organic,7,117,7731.12
+C03570,Rahul Sharma,Delhi,Google Ads,8,363,7720.48
+C01092,Rahul Sharma,Noida,Whatsapp Campaign,7,139,7718.39
+C04514,Priya Verma,Chennai,Instagram Ads,9,229,7700.57
+C03496,Rahul Sharma,Pune,Google Ads,9,199,7694.97
+C03252,Rahul Sharma,Hyderabad,Instagram Ads,8,141,7691.76
+C00548,Rohan Agarwal,Hyderabad,Organic,9,272,7688.13
+C03675,Neha Singh,Pune,Organic,8,94,7686.31
+C02129,Neha Singh,Bengaluru,Organic,8,106,7669.36
+C01098,Priya Verma,Pune,Organic,9,175,7667.81
+C01914,Priya Verma,Pune,Instagram Ads,8,122,7666.64
+C03452,Ananya Mishra,Mumbai,Google Ads,9,156,7666.64
+C03828,Rahul Sharma,Noida,Instagram Ads,8,260,7658.14
+C04708,Rahul Sharma,Pune,Whatsapp Campaign,7,249,7657.42
+C00416,Sneha Patel,Delhi,Google Ads,8,99,7653.55
+C00455,Neha Singh,Noida,Google Ads,7,169,7650.46
+C01574,Rohan Agarwal,Delhi,Instagram Ads,8,131,7648.11
+C00720,Rohan Agarwal,Chennai,Referral,6,252,7639.87
+C00195,Rahul Sharma,Delhi,Google Ads,8,129,7631.29
+C04215,Rohan Agarwal,Gurugram,Whatsapp Campaign,8,149,7629.63
+C02473,Priya Verma,Bengaluru,Organic,10,129,7627.14
+C04243,Amit Kumar,Chennai,Organic,7,111,7607.19
+C01987,Ananya Mishra,Delhi,Google Ads,8,173,7606.74
+C00955,Amit Kumar,Bengaluru,Referral,8,198,7593.54
+C03083,Rahul Sharma,Hyderabad,Instagram Ads,8,386,7589.57
+C01810,Sneha Patel,Bengaluru,Organic,8,123,7584.34
+C02184,Rohan Agarwal,Bengaluru,Whatsapp Campaign,6,177,7581.07
+C01432,Neha Singh,Hyderabad,Whatsapp Campaign,8,129,7571.93
+C02570,Arjun Gupta,Hyderabad,Instagram Ads,8,118,7549.04
+C01160,Sneha Patel,Hyderabad,Organic,7,101,7547.58
+C02666,Priya Verma,Chennai,Organic,8,123,7546.87
+C00805,Amit Kumar,Mumbai,Referral,7,282,7543.32
+C02667,Rohan Agarwal,Noida,Google Ads,7,94,7531.41
+C02501,Sneha Patel,Hyderabad,Instagram Ads,8,206,7526.02
+C00264,Neha Singh,Delhi,Referral,11,94,7513.52
+C01560,Arjun Gupta,Mumbai,Organic,8,139,7508.71
+C03683,Priya Verma,Gurugram,Google Ads,10,209,7508.64
+C01697,Sneha Patel,Mumbai,Instagram Ads,8,229,7504.69
+C00134,Priya Verma,Pune,Referral,9,93,7504.02
+C03880,Ananya Mishra,Pune,Instagram Ads,8,243,7502.2
+C00220,Priya Verma,Hyderabad,Google Ads,9,159,7489.21
+C03271,Sneha Patel,Gurugram,Google Ads,7,150,7484.59
+C01101,Priya Verma,Bengaluru,Google Ads,10,146,7479.9
+C03536,Neha Singh,Noida,Instagram Ads,7,371,7467.2
+C00719,Neha Singh,Pune,Google Ads,8,271,7462.93
+C00090,Priya Verma,Mumbai,Organic,8,332,7457.97
+C01477,Rohan Agarwal,Delhi,Whatsapp Campaign,8,206,7457.71
+C03410,Rohan Agarwal,Chennai,Instagram Ads,8,217,7440.82
+C02466,Neha Singh,Delhi,Referral,10,173,7435.26
+C03476,Arjun Gupta,Hyderabad,Instagram Ads,8,185,7434.19
+C03459,Sneha Patel,Mumbai,Organic,8,104,7432.23
+C04726,Rahul Sharma,Hyderabad,Organic,7,98,7427.13
+C01801,Amit Kumar,Gurugram,Referral,10,158,7423.3
+C03513,Sneha Patel,Gurugram,Whatsapp Campaign,7,168,7416.57
+C00040,Sneha Patel,Pune,Referral,9,106,7408.18
+C04035,Amit Kumar,Gurugram,Organic,6,512,7403.9
+C04526,Priya Verma,Bengaluru,Instagram Ads,9,168,7403.63
+C04460,Arjun Gupta,Gurugram,Referral,7,94,7396.56
+C02372,Priya Verma,Hyderabad,Whatsapp Campaign,8,157,7396.35
+C04642,Arjun Gupta,Chennai,Referral,10,130,7386.9
+C04141,Arjun Gupta,Bengaluru,Whatsapp Campaign,7,110,7386.36
+C04147,Priya Verma,Delhi,Google Ads,9,99,7383.33
+C01375,Neha Singh,Pune,Organic,10,92,7380.21
+C00048,Neha Singh,Pune,Whatsapp Campaign,9,97,7357.88
+C02996,Amit Kumar,Pune,Google Ads,8,223,7352.3
+C02706,Priya Verma,Gurugram,Organic,8,105,7352.18
+C01213,Sneha Patel,Hyderabad,Whatsapp Campaign,8,181,7351.09
+C01130,Rahul Sharma,Pune,Whatsapp Campaign,6,344,7332.56
+C03209,Arjun Gupta,Delhi,Referral,8,207,7331.27
+C04125,Rohan Agarwal,Mumbai,Referral,9,123,7319.53
+C01256,Sneha Patel,Pune,Organic,9,100,7316.78
+C00940,Sneha Patel,Delhi,Organic,8,219,7313.05
+C03517,Priya Verma,Gurugram,Organic,7,200,7298.67
+C00152,Rahul Sharma,Gurugram,Whatsapp Campaign,8,213,7296.92
+C04797,Amit Kumar,Noida,Organic,8,99,7285.32
+C04419,Priya Verma,Pune,Organic,8,178,7283.5
+C00779,Rahul Sharma,Chennai,Whatsapp Campaign,7,109,7282.86
+C02683,Amit Kumar,Delhi,Referral,7,91,7281.69
+C00351,Neha Singh,Delhi,Instagram Ads,8,250,7264.64
+C00271,Amit Kumar,Chennai,Google Ads,9,173,7262.67
+C04519,Rahul Sharma,Noida,Organic,8,129,7250.97
+C02768,Arjun Gupta,Pune,Whatsapp Campaign,7,229,7243.88
+C00468,Rahul Sharma,Chennai,Whatsapp Campaign,6,436,7242.75
+C02553,Ananya Mishra,Gurugram,Organic,8,185,7239.1
+C02125,Neha Singh,Mumbai,Referral,7,208,7236.97
+C04140,Priya Verma,Delhi,Google Ads,7,114,7236.95
+C00108,Ananya Mishra,Bengaluru,Whatsapp Campaign,8,116,7233.35
+C01769,Amit Kumar,Delhi,Whatsapp Campaign,9,192,7227.03
+C03634,Neha Singh,Noida,Instagram Ads,7,216,7226.53
+C04647,Amit Kumar,Delhi,Referral,9,105,7220.46
+C02881,Neha Singh,Pune,Referral,9,110,7220.39
+C04858,Amit Kumar,Hyderabad,Organic,9,444,7214.99
+C04184,Rahul Sharma,Mumbai,Organic,8,439,7203.93
+C03490,Sneha Patel,Noida,Instagram Ads,7,101,7199.37
+C03796,Ananya Mishra,Pune,Google Ads,7,144,7191.61
+C01528,Amit Kumar,Noida,Google Ads,7,97,7179.89
+C00933,Priya Verma,Chennai,Referral,8,107,7178.88
+C01716,Amit Kumar,Gurugram,Instagram Ads,8,96,7173.94
+C03832,Amit Kumar,Noida,Whatsapp Campaign,8,302,7172.43
+C01521,Rahul Sharma,Hyderabad,Whatsapp Campaign,7,121,7172.32
+C01035,Ananya Mishra,Hyderabad,Referral,8,125,7162.91
+C01396,Amit Kumar,Hyderabad,Google Ads,8,93,7155.55
+C02368,Priya Verma,Noida,Organic,8,138,7151.41
+C04904,Ananya Mishra,Gurugram,Whatsapp Campaign,8,467,7147.28
+C04891,Rahul Sharma,Bengaluru,Whatsapp Campaign,7,100,7143.73
+C01363,Amit Kumar,Hyderabad,Google Ads,9,123,7136.3
+C03284,Rohan Agarwal,Bengaluru,Whatsapp Campaign,9,176,7136.23
+C00609,Rahul Sharma,Mumbai,Instagram Ads,8,394,7134.49
+C04038,Neha Singh,Mumbai,Referral,8,157,7127.7
+C00535,Priya Verma,Gurugram,Organic,7,189,7126.5
+C02158,Amit Kumar,Bengaluru,Instagram Ads,7,98,7114.43
+C04743,Neha Singh,Bengaluru,Google Ads,8,119,7103.89
+C01076,Rahul Sharma,Delhi,Instagram Ads,10,121,7099.81
+C00148,Ananya Mishra,Hyderabad,Referral,7,366,7099.02
+C00440,Priya Verma,Noida,Google Ads,8,148,7091.98
+C01158,Amit Kumar,Gurugram,Google Ads,7,355,7089.04
+C01355,Arjun Gupta,Delhi,Instagram Ads,8,133,7087.31
+C04118,Rahul Sharma,Noida,Instagram Ads,8,234,7082.72
+C00438,Neha Singh,Gurugram,Instagram Ads,8,285,7078.55
+C00275,Amit Kumar,Gurugram,Organic,7,123,7075.22
+C02713,Rahul Sharma,Mumbai,Organic,8,104,7071.14
+C01647,Arjun Gupta,Mumbai,Organic,6,151,7066.41
+C03466,Amit Kumar,Delhi,Whatsapp Campaign,8,123,7064.13
+C02380,Amit Kumar,Bengaluru,Organic,8,192,7063.16
+C00734,Rohan Agarwal,Delhi,Whatsapp Campaign,8,185,7062.79
+C02223,Ananya Mishra,Gurugram,Referral,9,106,7057.85
+C00344,Rahul Sharma,Pune,Google Ads,8,288,7052.76
+C03572,Priya Verma,Pune,Google Ads,8,129,7046.7
+C02560,Rahul Sharma,Mumbai,Instagram Ads,6,100,7044.79
+C00870,Amit Kumar,Bengaluru,Google Ads,9,115,7044.55
+C03596,Ananya Mishra,Bengaluru,Organic,8,126,7032.76
+C04237,Rohan Agarwal,Chennai,Google Ads,9,138,7024.2
+C04701,Ananya Mishra,Gurugram,Whatsapp Campaign,8,91,7012.75
+C02734,Amit Kumar,Mumbai,Whatsapp Campaign,10,94,7011.47
+C01114,Arjun Gupta,Gurugram,Instagram Ads,9,95,7008.63
+C03944,Rohan Agarwal,Mumbai,Referral,9,176,7005.28
+C04227,Arjun Gupta,Gurugram,Organic,7,134,7004.5
+C03997,Amit Kumar,Noida,Whatsapp Campaign,10,115,7003.57
+C00464,Rahul Sharma,Gurugram,Organic,8,184,6999.76
